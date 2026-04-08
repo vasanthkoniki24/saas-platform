@@ -14,7 +14,7 @@ Backend
 
 - FastAPI
 - SQLAlchemy
-- SQLite / PostgreSQL
+- PostgreSQL
 - Stripe API
 
 Frontend
@@ -170,12 +170,6 @@ Subscriptions
 
 - POST "/subscriptions/create-checkout-session"
 - GET "/subscriptions/status"
-
----
-
-👨‍💻 Author
-
-Vasanth Reddy
 
 ---
 
